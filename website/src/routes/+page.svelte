@@ -108,6 +108,13 @@
 			what: 'A BEST service on an ESP32 microcontroller, written from the specification alone.',
 			href: 'https://github.com/behavioralstate/best-mcu',
 			where: 'GitHub'
+		},
+		{
+			// Here and not among the services below: synion.io publishes no manifest of its own. What speaks BEST is what it writes.
+			name: 'Synion',
+			what: 'Writes an event-sourced .NET backend from a description in plain words. The backends it writes are BEST services.',
+			href: 'https://synion.io',
+			where: 'synion.io'
 		}
 	];
 
